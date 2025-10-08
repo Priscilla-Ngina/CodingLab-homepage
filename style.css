@@ -1,0 +1,101 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+/* .container {
+  width: 1200px;
+  margin-right: auto;
+  margin-left: auto;
+} */
+nav {
+  position: fixed;
+  background: #1b1b1b;
+  width: 100%;
+  z-index: 12;
+}
+.navigation-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: #333;
+  padding: 10px;
+  text-decoration: none;
+}
+.logo {
+  color: #fff;
+  font-size: 34px;
+  text-decoration: none;
+}
+.menu-list {
+  display: flex;
+  list-style: none;
+  margin-right: 20px;
+}
+.menu-text {
+  margin-right: 20px;
+  color: #fff;
+  font-size: 18px;
+  text-decoration: none;
+}
+.menu-text:hover {
+  background-color: #fff;
+  color: black;
+}
+.img {
+  background: url("simple-website-bg-img\ \(1\).jpg") no-repeat;
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.img::before {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.4);
+}
+.center {
+  position: absolute;
+  top: 52%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  padding: 0 20px;
+  text-align: center;
+}
+.center .title {
+  color: #fff;
+  font-size: 55px;
+  font-weight: 600;
+}
+.center .sub-title {
+  color: #fff;
+  font-size: 52px;
+  font-weight: 600;
+}
+.btns {
+  margin-top: 20px;
+}
+.btn {
+  padding: 5px 12px;
+}
+.btn-1 {
+  background-color: black;
+  color: #fff;
+  border: 2px solid white;
+  margin-right: 10px;
+  cursor: pointer;
+}
+.btn-1:hover {
+  background-color: white;
+  color: black;
+}
+.btn-2 {
+  cursor: pointer;
+  border: 2px solid white;
+}
